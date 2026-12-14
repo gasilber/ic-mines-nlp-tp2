@@ -186,7 +186,7 @@ La commande vérifie que `RESULTATS.md` est rempli. Elle mesure vos modèles sur
 
 Déposez ce fichier dans le dossier de dépôt du cloud de l'école :
 
-**[lien à donner]**
+<https://cloud.minesparis.psl.eu/index.php/s/jHW4F7fL6GdIEBA>
 
 Le mot de passe du dossier est donné en cours. Vous ne voyez pas les fichiers déjà déposés, ni les vôtres ni ceux des autres. Si vous déposez une nouvelle version, seule la plus récente compte.
 

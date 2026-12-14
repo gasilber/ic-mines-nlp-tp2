@@ -24,7 +24,7 @@ from pathlib import Path
 from . import donnees, score
 
 RACINE = Path(__file__).resolve().parents[1]
-DEPOT = ""   # À DONNER : le lien du dossier de dépôt du cloud de l'école
+DEPOT = "https://cloud.minesparis.psl.eu/index.php/s/jHW4F7fL6GdIEBA"   # le dossier de dépôt du cloud de l'école
 PARTIES = ["Le trigramme contre le bigramme", "Le lissage", "Des mots tirés", "L'assistant de programmation"]
 R_ADRESSE = re.compile(r"(?m)^Adresse électronique\s*:[ \t]*(?P<adresse>[^\n]*?)[ \t]*$")
 R_COURRIEL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}")
