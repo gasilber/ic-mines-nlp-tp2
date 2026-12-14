@@ -166,7 +166,7 @@ Commencez par prolonger le bigramme neuronal du cours. C'est une couche de 41 ne
 
 ## Ce que vous rendrez
 
-La date et l'heure limite de rendu de vos résultats est le **14/12/2026 à 23h59 AoE**.
+La date et l'heure limite de rendu de vos résultats est le **18/12/2026 à 9h00 AoE**.
 
 Vous rendrez un seul fichier, que prépare la commande `python3 -m tp2.rendu`. Avant de la lancer, remplissez `RESULTATS.md`, à la racine du dépôt. Ses commentaires disent quoi écrire dans chaque partie.
 
